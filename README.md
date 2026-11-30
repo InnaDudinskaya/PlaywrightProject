@@ -1,1 +1,1 @@
-# PlaywrightProject
+# Playwright UI Test Project
