@@ -1,6 +1,6 @@
 from playwright.sync_api import Error as PlaywrightError
-from test_UI_innadudinskaya_pw.pages.base_page import BasePage
-from test_UI_innadudinskaya_pw.pages.locators import cart_page_locators as loc
+from pages.base_page import BasePage
+from pages.locators import cart_page_locators as loc
 
 
 class CartPage(BasePage):
