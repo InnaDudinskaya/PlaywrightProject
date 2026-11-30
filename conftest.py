@@ -1,7 +1,7 @@
 import pytest
-from test_UI_innadudinskaya_pw.pages.cart_page import CartPage
-from test_UI_innadudinskaya_pw.pages.category_page import CategoryPage
-from test_UI_innadudinskaya_pw.pages.product_page import ProductPage
+from pages.cart_page import CartPage
+from pages.category_page import CategoryPage
+from pages.product_page import ProductPage
 
 
 @pytest.fixture()

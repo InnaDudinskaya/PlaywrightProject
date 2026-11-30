@@ -1,5 +1,5 @@
-from test_UI_innadudinskaya_pw.pages.base_page import BasePage
-from test_UI_innadudinskaya_pw.pages.locators import product_page_locators as loc
+from pages.base_page import BasePage
+from pages.locators import product_page_locators as loc
 from playwright.sync_api import expect
 
 
